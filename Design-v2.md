@@ -4,6 +4,8 @@
 - This class should be relatively immutable - each operation performed generates a new instance with the requested modifications.
 - The class will have functions which produce a new instance (operations) and functions which produce a primitives (outputs)
 - The class will have the following functions:
+  - `Unitz( input: string|number|Unitz, separator: string ): Unitz`
+    - Creates a new instance of Unitz
   - `scale( amount: number ): Unitz`
   - `scaleTo( unitValue: string ): Unitz`
     - If the Unitz class has 1gal you can say scaleTo 5gal and it will also multiply all other values as 
