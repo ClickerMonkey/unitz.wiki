@@ -13,6 +13,8 @@
   - `subtract( amount: string|Unitz, allowNegatives: boolean ): Unitz`
   - `best(): Unitz`
     - Converts all numbers to the unit that best fits it
+  - `filter( units: string|string[] ): Unitz'
+  - `each( callback: function( value: number, unit: string ) ): Unitz`
   - `getScaleTo( unitValue: string ): number`
     - What would I need to scale this by to get to the given unit value?
   - `get( unit: string, options: UnitzOptions ): any`
